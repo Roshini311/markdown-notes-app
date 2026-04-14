@@ -18,6 +18,8 @@ To build a lightweight, efficient, and user-friendly note-taking system that sup
 📱 Fully responsive design for mobile, tablet, and desktop
 🎨 Clean and intuitive UI/UX design
 ⚙️ Optimized performance with minimal load time
+
+
 🛠️ Tech Stack
 Frontend
 HTML5 (Semantic Structure)
@@ -38,22 +40,7 @@ CRUD operations (Create, Read, Update, Delete notes)
 REST API integration using Flask
 Client-side state management
 Responsive UI rendering across devices
-📁 Project Structure
-markdown-notes-app/
-│
-├── static/                  # Frontend assets
-│   ├── css/
-│   │   └── style.css       # Styling and responsive design
-│   ├── js/
-│   │   └── app.js          # Frontend logic (Markdown rendering, UI actions)
-│
-├── templates/
-│   └── index.html          # Main UI template (Flask rendering)
-│
-├── app.py                  # Flask backend (API + routing)
-├── requirements.txt        # Python dependencies
-├── README.md               # Project documentation
-└── .gitignore
+
 ⚙️ Installation & Setup Guide
 Step 1: Clone Repository
 git clone https://github.com/YOUR_USERNAME/markdown-notes-app.git
@@ -75,9 +62,7 @@ pip install -r requirements.txt
 Step 4: Run Application
 python app.py
 
-Open in browser:
 
-http://127.0.0.1:5000/
 📊 System Design Highlights
 Client-Server architecture using Flask
 RESTful API design for note operations
